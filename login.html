@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header style="height: 70px; background-color: black; color:white; display: flex; align-items: center; justify-content: center;">
+        <nav style=" height: 100%; width: 89%; display:flex; align-items: center; justify-content: space-between;">
+                <h1 style="font-family: sans-serif;">Bursaie</h1>
+                <div class="pages">
+                <a href="index.html" style="color: white;">Home</a>
+                <a href="about.html" style="color: white;">About</a>
+                <a href="contact.html" style="color: white;">Contact</a>
+                <a href="products.html" style="color: white;">Products</a>
+                <a href="login.html" style="color: black; background-color: white;padding: 10px;border-radius: 40%;">Login</a>
+                <a href="signup.html" style="color: black; background-color: white; padding: 10px; border-radius: 40%;">Signup</a>
+                </div>
+        </nav>
+    </header>
+    <main style="padding: 40px; font-family: sans-serif; background-image: url('black\ stoller.jpg'); background-size: cover;">
+        <h2 style="text-align: center; font-size: 40px; margin-bottom: 20px;">Login</h2>
+        <p style="text-align: center; font-size: 18px; margin-bottom: 40px; ">
+            Login to your account of Bursaie and enjoy the most valuable features of it.
+        </p>
+
+        <!-- Contact Form -->
+        <div style="width: 30%; margin: auto; background-color: #f4f4f4; padding: 20px; border-radius: 10px;">
+            <form action="#" method="post">
+                <label for="name" style="display: block; margin-bottom: 8px;">Enter your email</label>
+                <input type="email" id="name" name="name" required 
+                    style="width: 90%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;">
+
+                <label for="email" style="display: block; margin-bottom: 8px;">Your Password</label>
+                <input type="password" id="email" name="email" required
+                    style="width: 90%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;">
+
+                <button type="submit" style="width: 100%; padding: 10px; background-color: black; color: white; border: none; border-radius: 5px; cursor: pointer;">Login</button>
+                <p style="text-align: center; margin-top: 15px;">Don't have an account? <a href="signup.html" style="color: black;">Signup</a></p>
+            </form>
+        </div>
+    </main>
+
+     <footer style="height: 100px; background-color: black; color: white; display: flex; align-items: center; justify-content: center;">
+        <div style="text-align: center;">
+            <p>&copy; 2023 Bursaie. All rights reserved.</p>
+            <p style="padding-bottom: 8px;">Follow us on </p>
+            <div class="social-icons">
+                 <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/1234567890" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,211 @@
+*{
+    margin: 0%;
+    border: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.pages{
+    height: 100%;
+    width: 40%;
+    /* background-color: #f0f0f0; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-decoration: none;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+    display: inline-block; /* needed for transform to work */
+}
+.productsection{
+    height: 500px;
+    width: 100%;
+    /* background-color: yellow; */
+    padding-top: 40px;}
+
+    .productsection2{
+    height: 500px;
+    width: 100%;
+    /* background-color: yellow; */
+    padding-top: 40px;}
+
+.productbox{
+    height: 70%;
+    width: 100%;
+    /* background-color:blueviolet; */
+     display: flex;
+    align-items:center;
+    justify-content: center;
+}
+.product{
+    height: 90%;
+    width: 15%;
+    /* background-color: mediumpurple; */
+    margin-right: 10px;
+    margin-left: 10px;
+    border-radius: 20px;
+}
+.primage{
+    height: 70%;
+    background-image: url('post.png');
+    background-size: cover;
+}
+.prdescription{
+    height: 20%;
+    padding-top: 5px;
+    margin-top: 8px;
+    /* background-color: mediumvioletred; */
+}
+.prprice{
+     height: 10%;
+    /* background-color: red; */
+}
+
+/* Section 3 Styles */
+.section3{
+    height: 400px;
+    width: 100%;
+    background-color: lightblue;
+    margin-top: 60px;
+    display: flex;
+}
+.pic1{
+    height: 100%;
+    width: 50%;
+    background-image: url('black.jpg');
+     background-position: center;
+    background-size: cover;
+}
+.pic2{
+    height: 100%;
+    width: 50%;
+    background-image: url('skin.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.section4{
+    height: 600px;
+    width: 100%;
+    background-color: lightgreen;
+    margin-top: 60px;
+    display: flex;
+}
+.pic{
+    height: 100%;
+    width: 33.33%;
+    background-position: center;
+    background-size: cover;
+}
+.reviewsection{
+    height: 400px;
+    width: 100%;
+    margin-top: 40px;
+    padding-bottom: 60px;
+
+}
+.reviewbox{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 40px;
+}
+.review{
+    height:90%;
+    width: 15%;
+    margin-right: 10px;
+    background-color: white;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    border: 1px solid black;
+}
+.revimage{
+    height: 30%;
+    width: 40%;
+    background-size: cover;
+    border-radius: 90px;
+}
+.revcontent{
+    height: 50%;
+    width: 90%;
+    text-align: center;
+    
+}
+ .stars {
+    color: gold;
+    font-size: 14px;
+    text-align: center;
+  }
+  .buttonsection{
+    display: flex;
+    justify-content: center;
+    height: 60px;
+    width:100%;
+    /* background-color: salmon; */
+  }
+  .click-btn {
+        background-color: #ff6600;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .click-btn:hover {
+        transform: scale(1.2);
+        background-color: #ff8533;
+    }
+    footer a:hover{
+            color:grey !important;
+            transform: scale(1.2);
+            transition: transform 0.3s ease;
+    }
+    .pages a:hover{
+        color:grey !important;
+        transform: scale(1.2);
+        transition: transform 0.3s ease;
+    }
+
+/* about us page styles */
+.aboutsection{
+    height: 500px;
+    width: 100%;
+    background-color: rebeccapurple;
+    display: flex;
+    padding: 40px;
+}
+.aboutimg{
+    height: 80%;
+    width: 30%;
+    background-image: url('back.webp');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+.aboutcontent{
+    height: 80%;
+    width: 40%;
+    color: white;
+    padding: 40px;
+    padding-top: 60px;
+}
+.social-icons a {
+    color: white;
+    font-size: 24px;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: black;
+    transform: scale(1.2);
+}
